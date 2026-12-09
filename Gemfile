@@ -49,4 +49,4 @@ group :development, :test do
   gem "rubocop-rails-omakase", require: false
 end
 
-gem "jwt", "~> 3.3"
+gem "jwt", "~> 3.4"
